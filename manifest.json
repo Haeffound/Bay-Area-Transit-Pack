@@ -1,0 +1,13 @@
+{
+"id": "bay-area-pack",
+"name": "Bay Area Train Pack",
+"description": "This mod replace basegame NYC heavy metro with BART Metro, NYC Commuter train with the electric Stadler KISS bilevel electric train (Caltrain), the diesel Commuter commet becomes diesel tracks for several Diesel trains (SMART, ACE, Amtrak…), Tram become Airport APM.",
+"version": "1.0.0",
+"author": {
+"name": "Haeffound"
+},
+"main": "index.js",
+"dependencies": {
+"subway-builder": ">=1.8.0"
+}
+}
