@@ -1,2 +1,2 @@
-# Bay-Area-Transit-Pack
-Mod for the game Subway Builder; a pack of vehicles replacing the base game ones with San Francisco ones and adding more vehicles for the sounding area.
+# Bay Area Transit Pack
+Subway Builder Bay Area Transit Pack is a mod for the game Subway Builder that replace the base game vehicles into ones adapted to the San Francisco Bay Area.
